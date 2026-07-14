@@ -1,0 +1,9 @@
+¿Por qué es importante que las plataformas tecnológicas puedan recibir reportes o información
+ enviada por los ciudadanos de forma estructurada?
+Recibir información ciudadana estructurada (como categorías predefinidas
+, fechas y ubicaciones geográficas exactas) permite a las plataformas procesar
+, analizar y automatizar datos masivamente.
+ Esto optimiza los tiempos de respuesta
+ institucionales, facilita la toma de decisiones basadas 
+  en evidencia y promueve una gestión
+pública más transparente.
